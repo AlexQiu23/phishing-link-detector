@@ -7,12 +7,8 @@ under a minute without downloading anything.
 
 | Folder | Mimics | Used by tracks |
 |---|---|---|
-| `sparkov/` | `fraudTrain.csv`, `fraudTest.csv` | 1, 2 |
-| `paysim/` | the PaySim log CSV | 3 |
-| `baf/` | `Base.csv` | 4, 10 |
 | `phiusiil/` | `PhiUSIIL_Phishing_URL_Dataset.csv` (raw labels: 1 = legitimate) | 6 |
-| `ulb/` | `creditcard.csv` | 7 |
-| `elliptic/` | the three Elliptic CSVs | 9 |
-| `sms/` | the SMS Spam Collection file (getting-started notebook only) | none |
+
+The other tracks' fixtures were removed, since this project is Track 6 only.
 
 Don't edit these. If a test needs a different fixture, tell your TPM.
