@@ -7,9 +7,8 @@ A system that scores a link from 0 to 1 for phishing risk and decides to
 classifier and a shared, password-protected investigation chat that checks
 messages and links and searches earlier reports.
 
-**Live demo:** https://fraud-investigation-assistant.onrender.com/ 
-
-password: TwtsuEHwvroBsljkuYXBqATG
+**Live demo:** https://fraud-investigation-assistant.onrender.com/
+(sign-in password: `TwtsuEHwvroBsljkuYXBqATG`)
 
 ## Results
 
@@ -106,7 +105,8 @@ In `.env` (ignored by Git), set:
 
 - `POSTGRES_PASSWORD`: a local database password. Set it before the first
   start, because the database reads it only when it creates its volume.
-- `DEMO_PASSCODE`: the team sign-in password
+- `DEMO_PASSCODE`: the sign-in password for your local copy. You can choose
+  any value; it doesn't have to match the live demo's password.
 - `SESSION_SECRET`: a stable random signing key (`openssl rand -hex 32`)
 - `OPENAI_API_KEY`: required for live routing
 
